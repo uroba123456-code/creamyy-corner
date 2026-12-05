@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Creamy Corner - handcrafted ice cream in delicious flavours.">
+    <title>Flavors - The Creamy Corner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <div class="logo-container">
+                <img src="images/logo.png" alt="The Creamy Corner logo" class="logo">
+            </div>
+            <h1>The Creamy Corner</h1>
+        </a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-button">&#9776; Menu</label>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li><li><a href="flavors.html" class="active">Flavors</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="order.html">Order Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="page-title">Our Delicious Flavors</h2>
+        <p class="page-lead">Every flavour is made with the finest ingredients. Click <strong>View Details</strong> on any flavour to see more.</p>
+        <section id="flavors">
+            <article class="flavor">
+                <div class="img-wrap"><img src="images/decadent.jpg" alt="Decadent ice cream cone"></div>
+                <h3>Decadent</h3>
+                <p>Rich chocolate ice cream made with the finest cocoa.</p>
+                <p class="price">Rs. 300</p>
+                <a class="btn" href="flavors.html#decadent">View Details</a>
+            </article>            <article class="flavor">
+                <div class="img-wrap"><img src="images/madagascar.jpg" alt="Madagascar ice cream cone"></div>
+                <h3>Madagascar</h3>
+                <p>Classic and creamy, made with rich vanilla.</p>
+                <p class="price">Rs. 250</p>
+                <a class="btn" href="flavors.html#madagascar">View Details</a>
+            </article>            <article class="flavor">
+                <div class="img-wrap"><img src="images/berry-delight.jpg" alt="Berry Delight ice cream cone"></div>
+                <h3>Berry Delight</h3>
+                <p>Refreshing strawberry ice cream with real berry chunks.</p>
+                <p class="price">Rs. 275</p>
+                <a class="btn" href="flavors.html#berry-delight">View Details</a>
+            </article>            <article class="flavor">
+                <div class="img-wrap"><img src="images/mint-chip.jpg" alt="Mint Chip ice cream cone"></div>
+                <h3>Mint Chip</h3>
+                <p>Cool mint ice cream with crunchy chocolate chips.</p>
+                <p class="price">Rs. 290</p>
+                <a class="btn" href="flavors.html#mint-chip">View Details</a>
+            </article>            <article class="flavor">
+                <div class="img-wrap"><img src="images/cookie-crumble.jpg" alt="Cookie Crumble ice cream cone"></div>
+                <h3>Cookie Crumble</h3>
+                <p>Vanilla ice cream with a crunch of chocolate cookies.</p>
+                <p class="price">Rs. 320</p>
+                <a class="btn" href="flavors.html#cookie-crumble">View Details</a>
+            </article>            <article class="flavor">
+                <div class="img-wrap"><img src="images/pistachio.jpg" alt="Pistachio ice cream cone"></div>
+                <h3>Pistachio</h3>
+                <p>Nutty pistachio ice cream with a creamy texture.</p>
+                <p class="price">Rs. 350</p>
+                <a class="btn" href="flavors.html#pistachio">View Details</a>
+            </article>            <article class="flavor">
+                <div class="img-wrap"><img src="images/butterscotch.jpg" alt="Butterscotch ice cream cone"></div>
+                <h3>Butterscotch</h3>
+                <p>Sweet butterscotch ice cream with a hint of sea salt.</p>
+                <p class="price">Rs. 280</p>
+                <a class="btn" href="flavors.html#butterscotch">View Details</a>
+            </article>            <article class="flavor">
+                <div class="img-wrap"><img src="images/heavenly-hash.jpg" alt="Heavenly Hash ice cream cone"></div>
+                <h3>Heavenly Hash</h3>
+                <p>Chocolate and vanilla with nuts and marshmallows.</p>
+                <p class="price">Rs. 330</p>
+                <a class="btn" href="flavors.html#heavenly-hash">View Details</a>
+            </article>            <article class="flavor">
+                <div class="img-wrap"><img src="images/mango.jpg" alt="Mango ice cream cone"></div>
+                <h3>Mango</h3>
+                <p>Juicy mango ice cream made with love.</p>
+                <p class="price">Rs. 240</p>
+                <a class="btn" href="flavors.html#mango">View Details</a>
+            </article>            <article class="flavor">
+                <div class="img-wrap"><img src="images/matcha-tea.jpg" alt="Matcha Tea ice cream cone"></div>
+                <h3>Matcha Tea</h3>
+                <p>Delicate, creamy green tea ice cream.</p>
+                <p class="price">Rs. 360</p>
+                <a class="btn" href="flavors.html#matcha-tea">View Details</a>
+            </article>
+        </section>
+
+        <!-- Pop-up details (pure CSS using :target) -->
+        <div class="popup" id="decadent">
+            <div class="popup-content">
+                <img src="images/decadent.jpg" alt="Decadent ice cream cone">
+                <div class="popup-body">
+                    <h3>Decadent</h3>
+                    <p>Double-scoop chocolate with a dark chocolate drizzle and cocoa chips.</p>
+                    <p class="price">Price: Rs. 300</p>
+                    <a class="btn" href="order.html">Order This Flavor</a>
+                    <a class="btn light" href="#flavors">Close</a>
+                </div>
+            </div>
+        </div>
+        <div class="popup" id="madagascar">
+            <div class="popup-content">
+                <img src="images/madagascar.jpg" alt="Madagascar ice cream cone">
+                <div class="popup-body">
+                    <h3>Madagascar</h3>
+                    <p>Slow-churned vanilla with real vanilla beans, topped with a cherry.</p>
+                    <p class="price">Price: Rs. 250</p>
+                    <a class="btn" href="order.html">Order This Flavor</a>
+                    <a class="btn light" href="#flavors">Close</a>
+                </div>
+            </div>
+        </div>
+        <div class="popup" id="berry-delight">
+            <div class="popup-content">
+                <img src="images/berry-delight.jpg" alt="Berry Delight ice cream cone">
+                <div class="popup-body">
+                    <h3>Berry Delight</h3>
+                    <p>Fresh strawberries and berry pieces folded into creamy pink goodness.</p>
+                    <p class="price">Price: Rs. 275</p>
+                    <a class="btn" href="order.html">Order This Flavor</a>
+                    <a class="btn light" href="#flavors">Close</a>
+                </div>
+            </div>
+        </div>
+        <div class="popup" id="mint-chip">
+            <div class="popup-content">
+                <img src="images/mint-chip.jpg" alt="Mint Chip ice cream cone">
+                <div class="popup-body">
+                    <h3>Mint Chip</h3>
+                    <p>Refreshing mint with generous flakes of dark chocolate.</p>
+                    <p class="price">Price: Rs. 290</p>
+                    <a class="btn" href="order.html">Order This Flavor</a>
+                    <a class="btn light" href="#flavors">Close</a>
+                </div>
+            </div>
+        </div>
+        <div class="popup" id="cookie-crumble">
+            <div class="popup-content">
+                <img src="images/cookie-crumble.jpg" alt="Cookie Crumble ice cream cone">
+                <div class="popup-body">
+                    <h3>Cookie Crumble</h3>
+                    <p>Vanilla base loaded with crushed chocolate sandwich cookies.</p>
+                    <p class="price">Price: Rs. 320</p>
+                    <a class="btn" href="order.html">Order This Flavor</a>
+                    <a class="btn light" href="#flavors">Close</a>
+                </div>
+            </div>
+        </div>
+        <div class="popup" id="pistachio">
+            <div class="popup-content">
+                <img src="images/pistachio.jpg" alt="Pistachio ice cream cone">
+                <div class="popup-body">
+                    <h3>Pistachio</h3>
+                    <p>Made with roasted pistachios for a smooth, nutty finish.</p>
+                    <p class="price">Price: Rs. 350</p>
+                    <a class="btn" href="order.html">Order This Flavor</a>
+                    <a class="btn light" href="#flavors">Close</a>
+                </div>
+            </div>
+        </div>
+        <div class="popup" id="butterscotch">
+            <div class="popup-content">
+                <img src="images/butterscotch.jpg" alt="Butterscotch ice cream cone">
+                <div class="popup-body">
+                    <h3>Butterscotch</h3>
+                    <p>Golden butterscotch swirled with caramel crunch and a pinch of salt.</p>
+                    <p class="price">Price: Rs. 280</p>
+                    <a class="btn" href="order.html">Order This Flavor</a>
+                    <a class="btn light" href="#flavors">Close</a>
+                </div>
+            </div>
+        </div>
+        <div class="popup" id="heavenly-hash">
+            <div class="popup-content">
+                <img src="images/heavenly-hash.jpg" alt="Heavenly Hash ice cream cone">
+                <div class="popup-body">
+                    <h3>Heavenly Hash</h3>
+                    <p>Two scoops of chocolate and vanilla with marshmallow and chocolate chunks.</p>
+                    <p class="price">Price: Rs. 330</p>
+                    <a class="btn" href="order.html">Order This Flavor</a>
+                    <a class="btn light" href="#flavors">Close</a>
+                </div>
+            </div>
+        </div>
+        <div class="popup" id="mango">
+            <div class="popup-content">
+                <img src="images/mango.jpg" alt="Mango ice cream cone">
+                <div class="popup-body">
+                    <h3>Mango</h3>
+                    <p>Ripe mango pulp and fresh mango pieces, finished with a mint leaf.</p>
+                    <p class="price">Price: Rs. 240</p>
+                    <a class="btn" href="order.html">Order This Flavor</a>
+                    <a class="btn light" href="#flavors">Close</a>
+                </div>
+            </div>
+        </div>
+        <div class="popup" id="matcha-tea">
+            <div class="popup-content">
+                <img src="images/matcha-tea.jpg" alt="Matcha Tea ice cream cone">
+                <div class="popup-body">
+                    <h3>Matcha Tea</h3>
+                    <p>Smooth matcha green tea flavour that everyone loves.</p>
+                    <p class="price">Price: Rs. 360</p>
+                    <a class="btn" href="order.html">Order This Flavor</a>
+                    <a class="btn light" href="#flavors">Close</a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer-links"><a href="index.html">Home</a><a href="flavors.html">Flavors</a><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="order.html">Order Now</a></div>
+        <p>&copy; 2026 The Creamy Corner. All rights reserved.</p>
+    </footer>
+</body>
+</html>
