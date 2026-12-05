@@ -23,4 +23,4 @@ images/ (logo and flavour illustrations)
 ## Group Members
 - Member 1 – uroba 26f-3007
 - Member 2 – Noor 26f 3000
-- Member 3 – mahnoor ashfaq 26f 3011'#
+- Member 3 – mahnoor ashfaq 26f 3011
